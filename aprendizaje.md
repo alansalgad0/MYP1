@@ -1,0 +1,5 @@
+"#Lo que aprend¡" 
+"-crear repos, commits y PRs" 
+"Diferencia entre ramas y main" 
+"" 
+"## Lo que aun me confunde" 
