@@ -1,1 +1,1 @@
-"me gustaron los ejercicios guiados y PRs, mejorar¡a ejmplos a resolver y quisiera m s flujo con github actions." 
+"Me gusto el contenido del curso, mejoraria los ejemplos para tener m s pr ctica y tambi‚n mejorar¡a las instrucciones de las pr cticas, ie m s claras las instrucciones" 
